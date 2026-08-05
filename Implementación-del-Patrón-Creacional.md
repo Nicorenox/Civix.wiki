@@ -597,6 +597,9 @@ Esta organización permite separar claramente la lógica de negocio, el dominio,
 
 Durante el desarrollo se verificó el funcionamiento de la arquitectura mediante diferentes pruebas.
 
+**Video con prueba y pagina corriendo la funcionalidad critica solicitada**
+[▶️ Ver demostración del proyecto](https://drive.google.com/file/d/1X4F_Qde_Fz_eI3LohqHD47jqEh0ZQjoD/view?usp=sharing)
+
 ## Verificación del proyecto
 
 ```bash
