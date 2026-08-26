@@ -420,7 +420,7 @@ python manage.py runserver
 # - Login:          http://127.0.0.1:8000/api/login/ (Desde aca si se creo anteriormente un usuario como colaborador o administrador se dara un panel diferente en el cual se busca dar diferentes roles donde se podra crear una nueva inspeccion y confrimarla apareciendo en la bitacora)
 
 # - API:            http://127.0.0.1:8000/api/ (Verficar que la API este funcionando)
-
+```
 
 ---
 Pruebas de funcionamiento:
