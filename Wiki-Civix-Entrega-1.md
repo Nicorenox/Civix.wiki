@@ -421,6 +421,8 @@ python manage.py runserver
 
 # - API:            http://127.0.0.1:8000/api/ (Verficar que la API este funcionando)
 
+
+---
 Pruebas de funcionamiento:
 <img width="1520" height="573" alt="image" src="https://github.com/user-attachments/assets/871a1c50-a7d0-4e7d-bb1e-35cc4bfc2030" />
 
@@ -429,8 +431,6 @@ Pruebas de funcionamiento:
 <img width="420" height="492" alt="image" src="https://github.com/user-attachments/assets/8ecf7b8d-b150-49e8-885f-af2c6b015b79" />
 
 <img width="2466" height="1851" alt="image" src="https://github.com/user-attachments/assets/0897de5e-3edc-428e-b9e1-d82c8e0b7df9" />
-```
----
 
 ## 10. Checklist Entrega vs Desarrolado
 
@@ -478,14 +478,3 @@ Se implementó login real para los dos tipos de usuario descritos en la visión 
 El módulo de tokens de DRF asume el modelo `django.contrib.auth.models.User`. Este proyecto ya tenía su propio modelo `Usuario` (con su propio `rol`, `empresa`, etc.) desde el taller original — adoptar `authtoken` hubiera significado mezclar dos sistemas de usuario paralelos. Se optó por un `SesionToken` propio, más simple y coherente con la arquitectura ya existente.
 
 ---
-
-## 12. Frontend de demostración (PASO 13)
-
-Dos páginas HTML (vanilla JS, sin frameworks ni build step:
-
-- **`/api/login/`** — formulario de acceso. Al autenticar, guarda `token` y datos del `usuario` en `localStorage` y redirige al panel.
-- **`/api/panel/`** — panel único **adaptativo**: si `usuario.es_gerencial` es `true`, solo se muestran las secciones de consulta (proyectos, bitácora); si es un rol operativo, además se muestran los formularios de creación de proyecto/inspección y la bandeja de inspecciones pendientes con acciones de confirmar/corregir.
-
-Cada petición del panel ya envía `Authorization: Token <token>` (mediante el helper `civixFetch()`), aunque hoy ningún endpoint lo exige — el frontend queda listo para el día que se active `IsAuthenticated` de forma global, sin necesitar ningún cambio de JavaScript.
-
-**Flujo completo verificado real** (login → crear proyecto → crear inspección con foto → confirmar → bitácora actualizada → logout): ver PASO 13 de la guía de implementación para la salida exacta obtenida.
