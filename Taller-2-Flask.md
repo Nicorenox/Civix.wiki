@@ -84,6 +84,11 @@ Respuestas: `201` notificación enviada · `400` validación/JSON malformado · 
 - Costo: una llamada de red más y un punto de falla adicional (mitigado con timeout + fallback).
 - Limitación actual: el historial de notificaciones del microservicio vive en memoria; en un siguiente paso se persistiría (Redis/BD propia).
 
+## Pruebas desarrollo
+<img width="1830" height="241" alt="Captura de pantalla 2026-09-30 133955" src="https://github.com/user-attachments/assets/5ff10ec4-3976-4e75-928f-9345318975c4" />
+<img width="1377" height="667" alt="Captura de pantalla 2026-09-30 132102" src="https://github.com/user-attachments/assets/e2c1340a-fb05-4b2b-944a-0ba428a8adb5" />
+<img width="1451" height="312" alt="Captura de pantalla 2026-09-30 134452" src="https://github.com/user-attachments/assets/6edd877e-d771-41f1-8195-93926ddcd296" />
+
 ## Cómo ejecutar
 
 ```bash
