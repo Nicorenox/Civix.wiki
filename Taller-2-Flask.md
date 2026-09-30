@@ -87,10 +87,5 @@ Respuestas: `201` notificación enviada · `400` validación/JSON malformado · 
 ## Cómo ejecutar
 
 ```bash
-docker compose up --build
-# Probar el microservicio a través de Nginx:
-curl -X POST http://localhost/api/v2/notificaciones/ -H "Content-Type: application/json" \
-  -d '{"destinatario":"a@b.co","mensaje":"hola","proyecto":{"nombre":"Demo"}}'
-# Monolito a través de Nginx:
-curl http://localhost/api/
+Ver Readme fase de taller 2 donde se explica paso a paso
 ```
