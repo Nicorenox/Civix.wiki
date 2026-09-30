@@ -34,17 +34,6 @@ Pesos: Frecuencia de cambio 25 %, Consumo de recursos / I/O 30 %, Acoplamiento 4
 - **Ventaja técnica:** el monolito ya dependía de la abstracción `Notificador` (DIP + Factory), por lo que
   basta con una nueva implementación (`HttpNotificador`) sin modificar ningún Service ni vista.
 
-## Arquitectura
-
-```mermaid
-flowchart LR
-    C[Cliente / Navegador] --> N[Nginx :80]
-    N -- "/  y  /api/..." --> D[Django monolito :8000]
-    N -- "/api/v2/notificaciones/" --> F[Flask notificaciones :5000]
-    D --> P[(PostgreSQL)]
-    D -. "HttpNotificador (HTTP/JSON)" .-> F
-```
-
 ## Solución arquitectónica
 
 ### Nginx
